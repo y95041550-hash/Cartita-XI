@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Dafne ♡</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 35px 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(15, 10, 20, 0.48), rgba(15, 10, 20, 0.58)),
+        url("fondo.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: #fffafc;
+    font-family: "Segoe Script", "Brush Script MT", cursive;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 850px;
+    padding: 45px 30px;
+
+    background: rgba(20, 15, 25, 0.65);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 22px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.35);
+
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 58px);
+    font-weight: normal;
+    margin: 0 0 12px;
+}
+
+.subtitulo {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #f3dce9;
+}
+
+.introduccion {
+    font-size: 21px;
+    line-height: 1.8;
+    margin: 25px auto;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 13px 23px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.15);
+    color: white;
+
+    font-family: inherit;
+    font-size: 18px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: rgba(255,255,255,0.3);
+    transform: translateY(-3px);
+}
+
+#carta {
+    display: none;
+    margin-top: 45px;
+    padding: 30px 15px;
+
+    border-top: 1px solid rgba(255,255,255,0.3);
+
+    text-align: left;
+    animation: aparecer 0.8s ease;
+}
+
+#carta.visible {
+    display: block;
+}
+
+#carta h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.texto-carta {
+    font-size: 20px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+.firma {
+    text-align: right;
+    font-size: 23px;
+    margin-top: 35px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 18px 12px;
+        background-attachment: scroll;
+    }
+
+    .contenedor {
+        padding: 35px 20px;
+    }
+
+    .introduccion {
+        font-size: 19px;
+    }
+
+    .texto-carta {
+        font-size: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .botones {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>Para Dafne ♡</h1>
+
+    <p class="subtitulo">De Jhordan, para ti.</p>
+
+    <p class="introduccion">
+        He preparado algo para ti.
+        Espero que te guste. ♡
+    </p>
+
+    <div class="botones">
+
+        <button id="botonMusica" onclick="controlarMusica()">
+            ♫ Cancioncitas xd
+        </button>
+
+        <button id="botonCarta" onclick="mostrarCarta()">
+            💌 Leer la carta
+        </button>
+
+    </div>
+
+    <audio id="musica" loop>
+        <source src="sonrisitaS.mp3" type="audio/mpeg">
+    </audio>
+
+    <section id="carta">
+
+        <h2>Una carta para ti ♡</h2>
+
+        <div class="texto-carta">
+Carta XI 
+“Cuéntame la historia”
+
+
+Amor , no sabes cómo quisiera que estés aquí a mi lado y poder ver una tarde juntos , ver cualquier cosa o hablar hasta de cosas insignificantes que  estoy seguro que serían momentos bonitos , pero aún así no te siento distante , se que eres reservada , bueno según tu , y según yo no tanto , según tu no se cómo seré yo , según yo hablo mucho y hay veces que me gustaría no abrir la boca , pero me reconforta saber que aún nos quedan 65 años en promedio de vida , y si se puede , espero estar un poco más de tiempo contigo .
+Desde pequeño siempre he sido un miedoso , le tengo miedo a estar solo de por vida o a la muerte , cosas simples que las siento como un miedo , pero eso no me importa mucho ahora, porque te tengo a ti y pues contigo pasar el tiempo me hace sentir menos solo y no me interesa la idea de la muerte ya que estar contigo es y será una ventaja que he tenido y tendré ,mucha gente no vive el amor de la forma en la que yo y tú la vivimos , cada persona sabe amar , de formas distintas pero siempre tiene algo en común , pensar en algo o alguien, yo pienso en ti y también en el futuro,y mucha gente no vive lo suficiente para saber que se siente ser amado o amada , espero que estos meses que llevamos juntos te hayan mostrado un pedacito de lo que puedes significar para alguien que no es tu familia , no soy el único que te ama , tus amigos , amigas , personas a las que ayudaste aunque sea con un consejo, todas estás personas amamos a Dafne ,y todos de formas y razones distintas , si crees lo contrario recuerda que soy como tu espejo y si a mí me aman a ti también te amaran , y si a ti te aman no creo encontrar más amor del que recibo de ti , 
+Siempre amo tener un momento para escribirte cosas pequeñas y un tanto personales y siempre amaré cada momento compartido a tu lado , amor no todo el universo mundo te va a amar y conmigo pasa lo mismo, pero recuerda que si piensas que son muchos los que no te valoran , siempre habremos personas como yo , que te aman , y siempre habrá alguien que me ame , y se que serás tu , soy una buena persona y mala persona,  eso no me importara porque en todas mis versiones cada una tendrá un espacio para aprender a amarte y agradezco poder decir alto  "Te Amo Dafne❤️”
+        </div>
+
+        <p class="firma">
+            Con cariño, Jhordan. ♡
+        </p>
+
+    </section>
+
+</div>
+
+<script>
+
+const musica = document.getElementById("musica");
+const botonMusica = document.getElementById("botonMusica");
+
+function controlarMusica() {
+
+    if (musica.paused) {
+
+        musica.play().then(() => {
+            botonMusica.innerHTML = "Ⅱ Pausar canción";
+        }).catch(() => {
+            botonMusica.innerHTML = "♫ Cancioncitas xd";
+        });
+
+    } else {
+
+        musica.pause();
+        botonMusica.innerHTML = "♫ Cancioncitas xd";
+
+    }
+}
+
+function mostrarCarta() {
+
+    const carta = document.getElementById("carta");
+    const boton = document.getElementById("botonCarta");
+
+    carta.classList.toggle("visible");
+
+    if (carta.classList.contains("visible")) {
+
+        boton.innerHTML = "♡ Ocultar carta";
+
+        carta.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    } else {
+
+        boton.innerHTML = "💌 Leer la carta";
+
+    }
+}
+
+</script>
+
+</body>
+          </html>
+          
